@@ -1,0 +1,5 @@
+{
+  "name": "Elementor JSON Converter",
+  "description": "An AI-powered tool to convert raw HTML and CSS into Elementor-ready JSON structures.",
+  "requestFramePermissions": []
+}
